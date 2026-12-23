@@ -18,27 +18,21 @@ when the world forgot to provide a clean dataset.
 
 ---
 
-### a small problem with perfect coats
+I study computer science at Southern New Hampshire University and work in garment production at my family’s factory in Lahore. My work there has ranged from selecting yarns and reviewing samples to helping our accounting team move from paper records to digital systems.
 
-at my family’s garment factory in Lahore, I asked our pattern maker to change the cut of a girls’ coat. the first sample fell straight from the shoulders. I wanted it to come in at the waist and flare out into an A-line.
+Those two parts of my life came together when I started building **GarmentVision**, a computer vision prototype for garment inspection. I’d spent years looking at samples. Teaching a model what to look for made me reconsider how I’d learned to do it myself.
 
-we liked the second sample enough to change the entire line.
+### research focus .ᐟ  [adaptive visual intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence)
 
-now imagine training a vision model on the first sample.
+One sample I often think about is a girls’ coat that fell straight from the shoulders. I worked with our pattern maker to bring it in at the waist and give it an A-line silhouette. We adopted the new cut across the entire collection.
 
-**the better coat could be the anomaly.**
+An inspector who had seen both samples would know which one we’d approved. A model trained on the original cut might flag the revision. **The better coat could be the anomaly.**
 
-that’s the part of visual inspection I keep coming back to. on a factory floor, the definition of “correct” can change in a single conversation with the pattern maker.
+That distinction between a defect and an intentional change is what draws me to visual anomaly detection. For GarmentVision, I worked with roughly 2,000 labelled images across four defect classes. I’m now interested in how much of that labelling effort we could spare an inspector when the next collection arrives.
 
-### currently .ᐟ  [adaptive visual intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence)
+> **If an inspector could review just five images from a new production line, which five should the model show them?**
 
-I built **GarmentVision**, a YOLOv8 inspection prototype, using roughly 2,000 labelled images across four defect classes. during a demo with a factory employee, it missed a tear in a pair of trousers.
-
-I’m interested in both kinds of mistakes. missing a defect is expensive. flagging an entire season’s new collection would be a fairly spectacular way to lose the trust of the people using your software.
-
-> **if an inspector could review just five images from a new production line, which five should the model show them?**
-
-that’s the experiment I’d like to run next. compare random sampling with a model that asks about the cases it’s least certain of, then measure missed defects and false alarms on the rest of the line.
+One experiment I’d like to try is to compare five randomly selected images with the five the model is least certain about. After incorporating the inspector’s feedback, I’d measure how often each approach misses defects or flags acceptable garments.
 
 `visual anomaly detection` · `domain shift` · `active learning`
 
