@@ -3,107 +3,78 @@
 </p>
 <div align="center">
 
-# fatima mubasher
+# Fatima Mubasher
 
-`computer science` · `ai` · `computer vision`
+**Software Engineering · Applied AI · Computer Vision**
 
-trying to build machines that can learn  
-when the world forgot to provide a clean dataset.
-
-(˶ᵔ ᵕ ᵔ˶)
-
-**new york • philadelphia • lahore**
+New York · Philadelphia · Lahore
 
 </div>
 
----
+I learned to spot a problem in a garment sample long before I learned to train a model.
 
-I’m completing a **bachelor’s degree in computer science**. I’m also a co-founder of **Ribaeel** and have worked in garment production at my family’s factory in Lahore since 2018.
+I’m completing a **bachelor’s degree in computer science** and co-founded **Riabeel Botanical Beauty**. I build software for problems I’ve worked on firsthand, from tracking a shipment to deciding which garments need a second inspection.
 
-I learned to spot a problem in a sample long before I learned to train a model. At **Pearl Creation Hosiery**, I’ve worked with suppliers in China, selected yarns and fabrics, and helped decide which designs made it into production.
+I’m interested in **forward deployed engineering**, **full-stack development** and **machine learning** roles where I can work directly with the people using what I build.
 
-In 2021, I led the move from paper records to digital tracking for the accounting team at our factory of around 200 people. I set up the computers and built the spreadsheets we use to track materials, finished garments and shipments.
+## Applied AI & computer vision
 
-The project that brought those two sides of my work together is **GarmentVision**, a computer vision prototype for garment inspection. Teaching a model what to look for made me reconsider how I’d learned to do it myself.
+### GarmentVision · Automated visual inspection
 
-### research focus .ᐟ  [adaptive visual intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence)
+Since 2018, I’ve worked in garment production at **PC**, my family’s factory in Lahore. One of my favourite decisions involved a girls’ coat. The sample fell straight from the shoulders, so I worked with our pattern maker to give it an A-line silhouette. We adopted the new cut across the collection.
 
-One sample I often think about is a girls’ coat that fell straight from the shoulders. I worked with our pattern maker to bring it in at the waist and give it an A-line silhouette. We adopted the new cut across the entire collection.
+Our team knew the change was deliberate. A model trained on the original cut might flag the revision. **The better coat could be the anomaly.**
 
-Our production team knew the change was deliberate. A model trained on the original cut might flag the revision. **The better coat could be the anomaly.**
+For **GarmentVision**, my quality control prototype, I converted polygon annotations into bounding boxes for roughly **2,000 training images**. I used YOLOv8 for object detection and built a Streamlit dashboard where reviewers can inspect cuts, holes, stains and thread defects by production line.
 
-That distinction between a defect and an intentional change is what draws me to visual anomaly detection. For GarmentVision, I prepared roughly 2,000 labelled images for YOLOv8 and built a dashboard to review cuts, holes, stains and thread defects by production line. I’m now interested in how much of that labelling effort we could spare an inspector when the next collection arrives.
+### [Adaptive Visual Intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence) · Research in progress
 
-> **If an inspector could review just five images from a new production line, which five should the model show them?**
+A change in fabric, lighting or cut can shift the distribution of images a model sees. I’m exploring **active learning** as a way to adapt to that shift with limited human feedback.
 
-One experiment I’d like to try is to compare five randomly selected images with the five the model is least certain about. After incorporating the inspector’s feedback, I’d measure how often each approach misses defects or flags acceptable garments.
+> If an inspector could review just five images from a new production line, which five should the model show them?
 
-`visual anomaly detection` · `domain shift` · `active learning`
+My proposed experiment compares random sampling with uncertainty sampling. I’d give each approach the same labelling budget, then measure missed defects and false alarms on a separate set of images from the new line.
 
----
+## Selected engineering projects
 
-### things i've built ୨୧
+**[Travlr Getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application) · Full-stack web development**  
+I connected an Angular admin interface to a Node.js and Express REST API backed by MongoDB. I added JWT authentication for operations that change trip records and documented how to test access with valid, missing and invalid tokens.  
+[API routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js) · [Postman tests and browser checks](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
 
-**[a pirate with a replay buffer](https://github.com/fatimamubasherr/cs340_current_emerging_trends)**  
-The maze came with the assignment. I trained the pirate to find the treasure using deep Q-learning and experience replay.
+**[Search and rescue dashboard](https://github.com/fatimamubasherr/cs499-capstone-portfolio) · Python and MongoDB**  
+For my capstone, I redesigned [my original dashboard](https://github.com/fatimamubasherr/cs340_client_server_development) to rank dogs for rescue training. I separated scoring logic from database queries, added pagination and used MongoDB indexes and aggregation pipelines to support search.
 
-**[a search engine for search dogs](https://github.com/fatimamubasherr/cs499-capstone-portfolio)**  
-I revisited [my original dashboard](https://github.com/fatimamubasherr/cs340_client_server_development) for my capstone. I built a ranking function for rescue training candidates and separated the search logic from the MongoDB queries.
+**[Treasure maze agent](https://github.com/fatimamubasherr/cs340_current_emerging_trends) · Deep reinforcement learning**  
+I implemented a deep Q-learning agent in a supplied maze environment. The agent learns from past moves through experience replay and balances exploring new routes with following familiar ones.
 
-**[travlr getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application)**  
-I built an Angular admin interface and protected the Express API’s write operations with JWT authentication.  
-[the routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js)  /  [what happens when you show up with a very slightly wrong token](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
+**[Interactive 3D scene](https://github.com/fatimamubasherr/cs330-graphic-visualization) · C++ and OpenGL**  
+I built a navigable scene with custom geometry, textures, lighting and camera controls. Proof that I can, in fact, create a world and still get lost in it.
 
-**[a little world in C++ and OpenGL](https://github.com/fatimamubasherr/cs330-graphic-visualization)**  
-custom geometry, textures, lighting and camera controls.  
-proof that I can, in fact, create a world and still get lost in it.
+## Product development & systems integration
 
----
+**Riabeel Botanical Beauty · Co-founder and Vice President**  
+I built our Shopify storefront and configured the ORIO shipping integration so our team can book shipments and track delivery updates. I also co-designed our best-selling product, an oak gua sha tool, with my mum and sisters. We worked with a woodworker to turn our sketches into the finished piece.
 
-### things that don’t have a repo
+I’m especially proud of that one. I had a hand in everything from the curve of the wood to the shipping label.
 
-At **Ribaeel**, the wellness brand I co-founded with my family, I work on both product design and the software behind the business.
+**PC · Manufacturing operations and business systems**  
+In 2021, I led the accounting team’s move from paper records to digital tracking at our factory of roughly 200 people. I set up the team’s computers and built Excel and Google Sheets workflows for inventory, incoming materials and outbound shipments. My production work also covers supplier coordination, sampling and quality control.
 
-My mum, my sisters and I sketched a gua sha tool and worked with a woodworker to make it out of oak. **It became our best seller.** I also built our Shopify storefront and connected it to our shipping provider, ORIO.
+## Technical skills
 
-I’m particularly proud of that one. I had a hand in everything from the curve of the wood to the shipping label.
-
----
-
-### things living in my head rent-free
-
-I’m especially interested in machines that can say
-
-> *“I haven't seen this before.”*
-
-instead of confidently making something up.
-
-respectfully, same.
+- **Languages** · Python, JavaScript, Java, C++, SQL
+- **Machine learning and vision** · PyTorch, OpenCV, YOLOv8, Streamlit
+- **Web and data** · Angular, Node.js, Express, REST APIs, MongoDB, PostgreSQL
+- **Workflow automation and testing** · Docker, n8n, Postman, JUnit 5, Git
 
 ---
-
-### toolbox .ᐟ
-
-`python`　`c++`　`java`　`sql`　`javascript`  
-`pytorch`　`opencv`　`mongodb`　`postgresql`　`docker`
-
----
-
-computer science / research / occasionally desserts
-
-<br>
 
 <div align="center">
 
-`learn → question → adapt`
+*The question I keep coming back to*
 
-⋆｡°✩
+**How little human feedback does a visual system need to adapt to a place it’s never seen before?**
 
-**if it works:** research  
-**if it doesn't:** also research
-
-(づ｡◕‿‿◕｡)づ
+୨୧
 
 </div>
-
-
