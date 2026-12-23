@@ -26,7 +26,7 @@ Those two parts of my life came together when I started building **GarmentVision
 
 One sample I often think about is a girls’ coat that fell straight from the shoulders. I worked with our pattern maker to bring it in at the waist and give it an A-line silhouette. We adopted the new cut across the entire collection.
 
-An inspector who had seen both samples would know which one we’d approved. A model trained on the original cut might flag the revision. **The better coat could be the anomaly.**
+Our production team knew the change was deliberate. A model trained on the original cut might flag the revision. **The better coat could be the anomaly.**
 
 That distinction between a defect and an intentional change is what draws me to visual anomaly detection. For GarmentVision, I worked with roughly 2,000 labelled images across four defect classes. I’m now interested in how much of that labelling effort we could spare an inspector when the next collection arrives.
 
