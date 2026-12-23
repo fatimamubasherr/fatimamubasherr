@@ -1,39 +1,111 @@
 <p align="center">
   <img src="profile-banner.PNG" width="100%" alt="Fatima's research desk">
 </p>
+<div align="center">
 
-# Hi, I’m Fatima Mubasher ୨୧
+# fatima mubasher
 
-I build software for the parts of a business I’ve worked in myself. I helped move a garment factory’s accounting team from paper records to spreadsheets, then connected our Shopify store at Ribaeel to its shipping provider.
+`computer science` · `ai` · `computer vision`
 
-These days I’m especially interested in **computer vision for manufacturing**. My favorite question came from a pair of ripped trousers.
+trying to build machines that can learn  
+when the world forgot to provide a clean dataset.
 
-## Selected work
+(˶ᵔ ᵕ ᵔ˶)
 
-### [Travlr Getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application) · Full-stack development
+**new york • philadelphia • lahore**
 
-Connected an Angular admin dashboard to a Node.js and Express API backed by MongoDB. Anyone can browse trips, but editing one requires a valid login token.
-
-[API routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js) · [Postman and browser checks](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
-
-### [Search and rescue dashboard](https://github.com/fatimamubasherr/cs499-capstone-portfolio) · Python and MongoDB
-
-How do you help a rescue team narrow down a list of dogs for training? For my computer science capstone, I revisited [my original dashboard](https://github.com/fatimamubasherr/cs340_client_server_development), separated the search logic from database access, and added scoring, ranked results and pagination.
-
-### [Treasure maze agent](https://github.com/fatimamubasherr/cs340_current_emerging_trends) · Reinforcement learning
-
-Implemented a deep Q-learning agent in a provided maze environment. The agent learns from past moves through experience replay and balances exploring new paths with following familiar ones.
-
-## About those trousers
-
-During a demo of **GarmentVision**, a factory employee and I tried my inspection prototype on a torn pair of trousers. We could both see the tear. The model missed it.
-
-That’s the problem I keep coming back to. A factory can change fabrics, colors and cuts every season. Where does the next set of labeled images come from?
-
-> How little human feedback does a vision system need to adapt to something it hasn’t seen before?
-
-I’m exploring that question through [Adaptive Visual Intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence), an early research project on visual anomaly detection and domain shift.
+</div>
 
 ---
 
-Computer science at SNHU · garment manufacturing · occasionally desserts ୨୧
+### currently .ᐟ  [adaptive visual intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence)
+
+my first job at my dad’s factory was putting stickers on sweaters.
+
+somewhere between that and picking out yarn, linings and accessories for tiny people,  
+I decided I wanted to teach a machine to spot defects in clothes.
+
+anyway. we showed **GarmentVision** a pair of ripped trousers.
+
+there were three of us looking at the trousers.  
+two of us could see the rip.
+
+(¬_¬")
+
+I keep thinking about what happens next season. we change the yarn, the colours, the cut. sometimes we make a whole sample just to decide the lining has to go.
+
+who’s going to label all of that again?
+
+> **how little human help does a visual system need  
+> to adapt to somewhere it has never seen before?**
+
+`visual anomaly detection` · `domain shift` · `limited supervision`  
+`uncertainty` · `human feedback`
+
+---
+
+### things i've built ୨୧
+
+**[a pirate with a replay buffer](https://github.com/fatimamubasherr/cs340_current_emerging_trends)**  
+deep Q-learning in a treasure maze. I was given the maze. the pirate’s questionable decision-making was my department.
+
+**[a search engine for search dogs](https://github.com/fatimamubasherr/cs499-capstone-portfolio)**  
+I came back to [an old dashboard of mine](https://github.com/fatimamubasherr/cs340_client_server_development) for my capstone. I had to decide what “best match” should mean for a rescue dog, then turn that into a ranking function.
+
+**[travlr getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application)**  
+Angular · Express · MongoDB · JWT  
+[the routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js)  /  [what happens when you show up with a very slightly wrong token](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
+
+**[a little world in C++ and OpenGL](https://github.com/fatimamubasherr/cs330-graphic-visualization)**  
+custom geometry, textures, lighting and camera controls.  
+proof that I can, in fact, create a world and still get lost in it.
+
+---
+
+### things that don’t have a repo
+
+my mum, my sisters and I drew a gua sha tool and had a woodworker make it out of oak.  
+it’s now our best seller at **Ribaeel**.
+
+I also built the Shopify store and connected it to our shipping provider.  
+so I’ve had a hand in everything from the curve of the wood to the shipping label.
+
+---
+
+### things living in my head rent-free
+
+I’m especially interested in machines that can say
+
+> *“I haven't seen this before.”*
+
+instead of confidently making something up.
+
+respectfully, same.
+
+---
+
+### toolbox .ᐟ
+
+`python`　`c++`　`java`　`sql`　`javascript`  
+`pytorch`　`opencv`　`mongodb`　`postgresql`　`docker`
+
+---
+
+computer science at SNHU / research / occasionally desserts
+
+<br>
+
+<div align="center">
+
+`learn → question → adapt`
+
+⋆｡°✩
+
+**if it works:** research  
+**if it doesn't:** also research
+
+(づ｡◕‿‿◕｡)づ
+
+</div>
+
+
