@@ -57,7 +57,7 @@ I built our Shopify storefront and configured the ORIO shipping integration so o
 
 I’m especially proud of that one. I had a hand in everything from the curve of the wood to the shipping label.
 
-**PC · Manufacturing operations and business systems**  
+**PC Manufacturers · Manufacturing operations and business systems**  
 In 2021, I led the accounting team’s move from paper records to digital tracking at our factory of roughly 200 people. I set up the team’s computers and built Excel and Google Sheets workflows for inventory, incoming materials and outbound shipments. My production work also covers supplier coordination, sampling and quality control.
 
 ## Technical skills
