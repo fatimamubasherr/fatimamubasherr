@@ -18,7 +18,7 @@ when the world forgot to provide a clean dataset.
 
 ---
 
-I study computer science at Southern New Hampshire University and work in garment production at my family’s factory in Lahore. My work there has ranged from selecting yarns and reviewing samples to helping our accounting team move from paper records to digital systems.
+I’m completing a bachelor’s degree in computer science and work in garment production at my family’s factory in Lahore. My work there has ranged from selecting yarns and reviewing samples to helping our accounting team move from paper records to digital systems.
 
 Those two parts of my life came together when I started building **GarmentVision**, a computer vision prototype for garment inspection. I’d spent years looking at samples. Teaching a model what to look for made me reconsider how I’d learned to do it myself.
 
@@ -85,7 +85,7 @@ respectfully, same.
 
 ---
 
-computer science at SNHU / research / occasionally desserts
+computer science / research / occasionally desserts
 
 <br>
 
