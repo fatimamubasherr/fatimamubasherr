@@ -1,127 +1,39 @@
 <p align="center">
   <img src="profile-banner.PNG" width="100%" alt="Fatima's research desk">
 </p>
-<div align="center">
 
-# fatima mubasher
+# Hi, I’m Fatima Mubasher ୨୧
 
-`computer science` · `ai` · `computer vision`
+I build software for the parts of a business I’ve worked in myself. I helped move a garment factory’s accounting team from paper records to spreadsheets, then connected our Shopify store at Ribaeel to its shipping provider.
 
-trying to build machines that can learn  
-when the world forgot to provide a clean dataset.
+These days I’m especially interested in **computer vision for manufacturing**. My favorite question came from a pair of ripped trousers.
 
-(˶ᵔ ᵕ ᵔ˶)
+## Selected work
 
-**new york • philadelphia • lahore**
+### [Travlr Getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application) · Full-stack development
 
-</div>
+Connected an Angular admin dashboard to a Node.js and Express API backed by MongoDB. Anyone can browse trips, but editing one requires a valid login token.
 
----
+[API routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js) · [Postman and browser checks](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
 
-### currently .ᐟ
+### [Search and rescue dashboard](https://github.com/fatimamubasherr/cs499-capstone-portfolio) · Python and MongoDB
 
-**adaptive visual intelligence**
+How do you help a rescue team narrow down a list of dogs for training? For my computer science capstone, I revisited [my original dashboard](https://github.com/fatimamubasherr/cs340_client_server_development), separated the search logic from database access, and added scoring, ranked results and pagination.
 
-I started with a pretty normal idea:
+### [Treasure maze agent](https://github.com/fatimamubasherr/cs340_current_emerging_trends) · Reinforcement learning
 
-> use computer vision to find defects in garment manufacturing.
+Implemented a deep Q-learning agent in a provided maze environment. The agent learns from past moves through experience replay and balances exploring new paths with following familiar ones.
 
-then I went looking for the data.
+## About those trousers
 
-the data, unfortunately, had other plans.
+During a demo of **GarmentVision**, a factory employee and I tried my inspection prototype on a torn pair of trousers. We could both see the tear. The model missed it.
 
-(¬_¬")
+That’s the problem I keep coming back to. A factory can change fabrics, colors and cuts every season. Where does the next set of labeled images come from?
 
-factories don't always have giant labelled image archives sitting around,
-and asking people to create one just gives humans another job to do.
+> How little human feedback does a vision system need to adapt to something it hasn’t seen before?
 
-so the question became more interesting:
-
-> **how little human help does a visual system need  
-> to adapt to somewhere it has never seen before?**
-
-right now I'm exploring
-
-`visual anomaly detection` · `domain shift` · `limited supervision`  
-`uncertainty` · `human feedback`
-
-mostly reading papers, running experiments,
-breaking things and then acting surprised when they break.
+I’m exploring that question through [Adaptive Visual Intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence), an early research project on visual anomaly detection and domain shift.
 
 ---
 
-### things i've built ୨୧
-
-**deep reinforcement learning**  
-taught an agent to make decisions using deep Q-learning,
-experience replay and exploration.
-
-sometimes it even made the correct ones.
-
-**3d graphics**  
-built an interactive world in C++ / OpenGL with custom geometry,
-textures, lighting and camera controls.
-
-proof that I can, in fact, create a world and still get lost in it.
-
-**software systems**  
-algorithms, databases, testing, security,
-mobile development and full-stack systems.
-
-a suspicious number of ways to produce an error message.
-
----
-
-### things living in my head rent-free
-
-`adaptive intelligence`  
-`computer vision`  
-`multimodal systems`  
-`learning with less data`  
-`human + ai systems`  
-`intelligent manufacturing`
-
-I'm especially interested in machines that can say
-
-> *“I haven't seen this before.”*
-
-instead of confidently making something up.
-
-respectfully, same.
-
----
-
-### toolbox .ᐟ
-
-`python`　`c++`　`java`　`sql`
-
-`machine learning`　`deep learning`　`reinforcement learning`  
-`computer vision`　`opengl`　`git`
-
-currently adding more tools while pretending
-my existing tabs are under control.
-
----
-
-### coordinates
-
-computer science / research / occasionally desserts
-
-currently building : **adaptive visual intelligence**
-
-<br>
-
-<div align="center">
-
-`learn → question → adapt`
-
-⋆｡°✩
-
-**if it works:** research  
-**if it doesn't:** also research
-
-(づ｡◕‿‿◕｡)づ
-
-</div>
-
-
+Computer science at SNHU · garment manufacturing · occasionally desserts ୨୧
