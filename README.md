@@ -18,42 +18,42 @@ when the world forgot to provide a clean dataset.
 
 ---
 
+### a small problem with perfect coats
+
+at my family’s garment factory in Lahore, I asked our pattern maker to change the cut of a girls’ coat. the first sample fell straight from the shoulders. I wanted it to come in at the waist and flare out into an A-line.
+
+we liked the second sample enough to change the entire line.
+
+now imagine training a vision model on the first sample.
+
+**the better coat could be the anomaly.**
+
+that’s the part of visual inspection I keep coming back to. on a factory floor, the definition of “correct” can change in a single conversation with the pattern maker.
+
 ### currently .ᐟ  [adaptive visual intelligence](https://github.com/fatimamubasherr/adaptive-visual-intelligence)
 
-my first job at my dad’s factory was putting stickers on sweaters.
+I built **GarmentVision**, a YOLOv8 inspection prototype, using roughly 2,000 labelled images across four defect classes. during a demo with a factory employee, it missed a tear in a pair of trousers.
 
-somewhere between that and picking out yarn, linings and accessories for tiny people,  
-I decided I wanted to teach a machine to spot defects in clothes.
+I’m interested in both kinds of mistakes. missing a defect is expensive. flagging an entire season’s new collection would be a fairly spectacular way to lose the trust of the people using your software.
 
-anyway. we showed **GarmentVision** a pair of ripped trousers.
+> **if an inspector could review just five images from a new production line, which five should the model show them?**
 
-there were three of us looking at the trousers.  
-two of us could see the rip.
+that’s the experiment I’d like to run next. compare random sampling with a model that asks about the cases it’s least certain of, then measure missed defects and false alarms on the rest of the line.
 
-(¬_¬")
-
-I keep thinking about what happens next season. we change the yarn, the colours, the cut. sometimes we make a whole sample just to decide the lining has to go.
-
-who’s going to label all of that again?
-
-> **how little human help does a visual system need  
-> to adapt to somewhere it has never seen before?**
-
-`visual anomaly detection` · `domain shift` · `limited supervision`  
-`uncertainty` · `human feedback`
+`visual anomaly detection` · `domain shift` · `active learning`
 
 ---
 
 ### things i've built ୨୧
 
 **[a pirate with a replay buffer](https://github.com/fatimamubasherr/cs340_current_emerging_trends)**  
-deep Q-learning in a treasure maze. I was given the maze. the pirate’s questionable decision-making was my department.
+deep Q-learning in a treasure maze. the maze came with the assignment. I trained the agent using experience replay and an exploration strategy.
 
 **[a search engine for search dogs](https://github.com/fatimamubasherr/cs499-capstone-portfolio)**  
-I came back to [an old dashboard of mine](https://github.com/fatimamubasherr/cs340_client_server_development) for my capstone. I had to decide what “best match” should mean for a rescue dog, then turn that into a ranking function.
+I revisited [my original dashboard](https://github.com/fatimamubasherr/cs340_client_server_development) for my capstone. I built a ranking function for rescue training candidates and separated the search logic from the MongoDB queries.
 
 **[travlr getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application)**  
-Angular · Express · MongoDB · JWT  
+an Angular admin app with JWT authentication and an Express API backed by MongoDB.  
 [the routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js)  /  [what happens when you show up with a very slightly wrong token](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
 
 **[a little world in C++ and OpenGL](https://github.com/fatimamubasherr/cs330-graphic-visualization)**  
