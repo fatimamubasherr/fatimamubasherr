@@ -37,9 +37,9 @@ My proposed experiment compares random sampling with uncertainty sampling. I’d
 
 ## Selected engineering projects
 
-**[Travlr Getaways](https://github.com/fatimamubasherr/cs465_full_stack_web_application) · Full-stack web development**  
+**[Travlr Getaways](https://github.com/fatimamubasherr/travlr-getaways) · Full-stack web development**  
 I connected an Angular admin interface to a Node.js and Express REST API backed by MongoDB. I added JWT authentication for operations that change trip records and documented how to test access with valid, missing and invalid tokens.  
-[API routes](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/app_api/routes/index.js) · [Postman tests and browser checks](https://github.com/fatimamubasherr/cs465_full_stack_web_application/blob/main/MODULE7_TESTING.md)
+[API routes](https://github.com/fatimamubasherr/travlr-getaways/blob/main/app_api/routes/index.js) · [Postman tests and browser checks](https://github.com/fatimamubasherr/travlr-getaways/blob/main/MODULE7_TESTING.md)
 
 **[Search and rescue dashboard](https://github.com/fatimamubasherr/cs499-capstone-portfolio) · Python and MongoDB**  
 For my capstone, I redesigned [my original dashboard](https://github.com/fatimamubasherr/cs340_client_server_development) to rank dogs for rescue training. I separated scoring logic from database queries, added pagination and used MongoDB indexes and aggregation pipelines to support search.
